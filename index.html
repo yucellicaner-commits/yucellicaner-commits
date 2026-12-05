@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A software developer portfolio covering SnapQuest, Digital Product Factory V2, and YouTube Shorts Autopilot.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>AI Application Builder | Developer Portfolio</title>
+<style>
+:root{color-scheme:dark;--bg:#11141b;--surface:#191e27;--ink:#f5f1e8;--muted:#b9c0c8;--line:#343d4b;--accent:#b9efcb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,sans-serif}
+.shell{width:min(1100px,calc(100% - 48px));margin-inline:auto}
+a{color:var(--accent);text-underline-offset:.28em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:24px;border-bottom:1px solid var(--line)}
+header strong,nav{font-size:.9rem} nav{display:flex;gap:22px;flex-wrap:wrap}
+.hero{padding-block:clamp(50px,9vw,106px) 52px}
+h1,h2,h3{font-family:Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.035em;margin:0}
+h1{font-size:clamp(2.85rem,7vw,5.5rem);max-width:1020px}
+h1 span{color:var(--accent)}
+.lead{max-width:640px;font-size:clamp(1.1rem,2.4vw,1.4rem);color:var(--muted);margin:22px 0 0}
+h2{font-size:clamp(2.3rem,5vw,3.6rem);margin-bottom:22px}
+h3{font-size:clamp(1.85rem,3.4vw,2.65rem)}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+article{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,4vw,38px);min-width:0;display:flex;flex-direction:column}
+.featured{grid-column:1/-1;background:linear-gradient(120deg,#1b2a2a 0%,var(--surface) 64%)}
+.featured p{max-width:790px}
+.kicker,.stack,.context{color:var(--muted);font-size:.9rem}
+.kicker{margin:0 0 10px;color:var(--accent);font-weight:600}
+.stack{border-top:1px solid var(--line);padding-top:14px;margin:12px 0 0}
+.results{display:flex;gap:8px 24px;flex-wrap:wrap;margin-top:auto;padding-top:12px}
+.results span{font-weight:600}
+.context{margin:8px 0 16px}
+#ai{padding-block:64px 40px}
+.ai-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.ai-grid h3{font-size:1.5rem}
+footer{color:var(--muted);border-top:1px solid var(--line);padding-block:24px 40px}
+@media(max-width:680px){.shell{width:calc(100% - 32px)}.projects,.ai-grid{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}nav{gap:16px}}
+</style>
+</head>
+<body>
+<header class="shell">
+<strong>Developer portfolio</strong>
+<nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#ai">AI-assisted work</a></nav>
+</header>
+<main class="shell">
+<section class="hero" aria-labelledby="title">
+<h1 id="title">AI application builder <span>&amp; software developer.</span></h1>
+<p class="lead">I build creative applications and automation systems, from on-device photo games to production tools with human review.</p>
+</section>
+<section id="projects" aria-labelledby="projects-title">
+<h2 id="projects-title">Selected projects</h2>
+<div class="projects">
+<article class="featured">
+<p class="kicker">Playable web prototype</p>
+<h3>SnapQuest</h3>
+<p>An offline-capable photo game with spot-the-difference and tile puzzles. Development progressed from playable browser modes to an experimental on-device photo engine. Players can use built-in scenes or their own photos.</p>
+<div class="results"><span>18 local commits</span><span>190 unit tests passed</span><span>104 browser checks passed</span></div>
+<p class="context">Windows recovery run. The experimental engine fell short of its photo quality target. Native iOS and Android builds await device validation.</p>
+<p class="stack">TypeScript · Expo · React Native · ONNX Runtime Web · Playwright</p>
+</article>
+<article>
+<p class="kicker">Local desktop tool and automation in development</p>
+<h3>Digital Product Factory V2</h3>
+<p>A desktop application for configuring, previewing, and generating digital stationery and games. V2 adds reusable layouts, preview controls, and automated layout validation. The associated Etsy AI Autopilot work explores seller-side preparation with human review.</p>
+<div class="results"><span>72 local commits</span><span>293 desktop tests passed on Linux</span></div>
+<p class="context">The separate Windows recovery suite recorded 1,180 passes and 16 failures. Live Etsy integration and publishing remain unverified.</p>
+<p class="stack">Python · PySide6 · Pillow · ReportLab · pytest</p>
+</article>
+<article>
+<p class="kicker">Local video workflow with human review</p>
+<h3>YouTube Shorts Autopilot</h3>
+<p>Development moved from an offline puzzle-video pilot to a local review dashboard. The pipeline checks that a puzzle has a unique solution, renders a vertical video, and runs quality checks before a person approves an export for manual publishing.</p>
+<div class="results"><span>25 local commits</span><span>164 tests passed</span></div>
+<p class="context">The Windows recovery run verified the dashboard and an offline sample render. Live YouTube publishing was outside that test run.</p>
+<p class="stack">Python · SQLite · FFmpeg · Pillow · pytest</p>
+</article>
+</div>
+</section>
+<section id="ai" aria-labelledby="ai-title">
+<h2 id="ai-title">AI-assisted work</h2>
+<div class="ai-grid">
+<div><h3>Grok</h3><p>I used Grok at the start of SnapQuest’s development and Grok Imagine for experimental visual clips in the Shorts project. I also evaluated Grok-generated clips for a Digital Product Factory media concept. That concept remains at the evaluation stage.</p></div>
+<div><h3>Claude</h3><p>I used Claude during SnapQuest’s experimental photo-engine iterations. The project documents browser tests and independent-photo evaluations that informed subsequent development.</p></div>
+</div>
+</section>
+</main>
+<footer class="shell">These commercial projects are privately owned. Their source code is private. Development and test figures reflect local records reviewed on December 5, 2026.</footer>
+</body>
+</html>
+
+
